@@ -29,4 +29,4 @@ Refer also to [`foundation-i18n-ap`](https://tquadrat.github.io/foundation-i18n-
 The current version for the annotation processor can be different from that for this component.
 
 ---  
-Last updated: 2026-12-13T22:11:51.381549608+01:00[Europe/Berlin]
+Last updated: 2026-12-14T15:43:20.880709514+01:00[Europe/Berlin]
